@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApexFleetGT.Api/ApexFleetGT.Api.csproj" />
+    <Project Path="src/ApexFleetGT.Application/ApexFleetGT.Application.csproj" />
+    <Project Path="src/ApexFleetGT.Domain/ApexFleetGT.Domain.csproj" />
+    <Project Path="src/ApexFleetGT.Infrastructure/ApexFleetGT.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ApexFleetGT.IntegrationTests/ApexFleetGT.IntegrationTests.csproj" />
+    <Project Path="tests/ApexFleetGT.UnitTests/ApexFleetGT.UnitTests.csproj" />
+  </Folder>
+</Solution>
